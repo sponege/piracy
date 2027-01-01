@@ -2,4 +2,4 @@
 # this means you can only use BgType_Text8bpp or BgType_ExRotation
 -g -gt -gB8
 -m -mR8
--p
+-p -gTFF00FF
